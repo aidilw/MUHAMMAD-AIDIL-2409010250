@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Perpustakaan Digital</title>
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>📚 Perpustakaan Digital</h1>
+  <p>Modern • Elegan • Interaktif</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Koleksi</a>
+  <a href="#">Pinjam</a>
+</nav>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <h2>Temukan Dunia Ilmu</h2>
+  <p>Buku terbaik hanya dalam satu klik</p>
+</section>
+
+<!-- CARD -->
+<section class="cards">
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794" />
+    <h3>Belajar HTML</h3>
+    <p>Dasar pembuatan website</p>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f" />
+    <h3>Belajar CSS</h3>
+    <p>Desain modern & responsive</p>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d" />
+    <h3>JavaScript</h3>
+    <p>Website interaktif</p>
+  </div>
+
+</section>
+
+<!-- FORM -->
+<section class="form-section">
+<h2>Peminjaman Buku</h2>
+
+<form id="formPinjam">
+  <input type="text" id="nama" placeholder="Nama">
+  <span id="errNama" class="error"></span>
+
+  <input type="email" id="email" placeholder="Email">
+  <span id="errEmail" class="error"></span>
+
+  <input type="number" id="telp" placeholder="No HP">
+  <span id="errTelp" class="error"></span>
+
+  <select id="buku">
+    <option value="">Pilih Buku</option>
+    <option>HTML</option>
+    <option>CSS</option>
+  </select>
+
+  <button type="submit">Pinjam</button>
+</form>
+</section>
+
+<!-- LIST -->
+<section class="list-section">
+<h2>Daftar Buku</h2>
+
+<input type="text" id="newItem" placeholder="Tambah buku">
+<button onclick="tambahItem()">Tambah</button>
+
+<ul id="list"></ul>
+</section>
+
+</main>
+
+<footer>
+  <p>©️ 2026 Perpustakaan Digital</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
